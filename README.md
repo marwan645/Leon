@@ -1,57 +1,82 @@
-## Leon - Creative Agency Landing Page
-
-- A responsive, single-page website for a creative agency, built with HTML, CSS and a little vanilla JavaScript.
+<div align="center">
  
-## Screenshots:
-- <img width="1919" height="1199" alt="home" src="https://github.com/user-attachments/assets/ffd08292-7ff1-4052-ad05-343d5cb06586" />
-- <img width="1920" height="497" alt="home1" src="https://github.com/user-attachments/assets/ea8ae87f-7595-4132-865f-ac166e6b9baf" />
-- <img width="1919" height="858" alt="services" src="https://github.com/user-attachments/assets/8f095837-2280-46ca-a2b7-6ec5764b0e0d" />
-- <img width="1916" height="1094" alt="portfolio" src="https://github.com/user-attachments/assets/ada30797-93d6-4785-b1fa-07ca0bde7c79" />
-- <img width="1919" height="808" alt="about" src="https://github.com/user-attachments/assets/ca83bb83-b443-47d1-b210-4d1a9f338735" />
--<img width="1919" height="543" alt="contact" src="https://github.com/user-attachments/assets/4753d88f-9949-4ae7-b976-650467911a14" />
-
-## About this project
-- This is a learning project. I built it by converting a free PSD design into code After finishing it with Elzero Web School (https://www.youtube.com/watch?v=MBq8ZFEIIaQ&list=PLDoPjvoNmBAzHSjcR-HnW9tnxyuye8KbF), I reviewed my own code, fixed the mistakes I found, and refactored it to be cleaner and more accessible.
-- PSD design credit: https://www.graphberry.com/item/leon-psd-agency-template
-- Icons: [Font Awesome](https://fontawesome.com)
-- Fonts: [Google Fonts](https://fonts.google.com)
-
-## Sections
-- Landing hero
-- Features
-- Services
-- Portfolio
-- About
-- Contact and footer
-
-## Built with
-- HTML5 - semantic structure (header, main, section, article, footer)
-- CSS3 - Grid, Flexbox, CSS variables, clamp() for fluid type
-- Font Awesome for icons, Google Fonts (Work Sans), normalize.css
-
-## What I improved after the first version
-- Fixed invalid HTML (unclosed and extra </div> tags) and a broken mailto link
+# 🦁 Leon
+ 
+### Creative Agency Landing Page
+ 
+A responsive, single-page website for a creative agency, built with HTML, CSS, and a little vanilla JavaScript.
+ 
+<br>
+ 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Font Awesome](https://img.shields.io/badge/Font_Awesome-528DD7?style=for-the-badge&logo=fontawesome&logoColor=white)
+![Responsive](https://img.shields.io/badge/Responsive-Design-2ea44f?style=for-the-badge)
+ 
+</div>
+ 
+---
+ 
+## 📖 About This Project
+ 
+This is a learning project. I built it by converting a free PSD design into code while following the Elzero Web School course.
+ 
+After finishing it, I went back to review my own code, fixed the mistakes I found, and refactored it to be cleaner and more accessible.
+ 
+## 🧩 Sections 
+| | |
+|:---|:---|
+| 🏠 **Landing hero** | The first impression and main call to action |
+| ✨ **Features** | What the agency offers at a glance |
+| 🛠️ **Services** | Detailed list of services |
+| 🖼️ **Portfolio** | Showcase of work |
+| 👥 **About** | Who the agency is |
+| 📬 **Contact & footer** | Contact details and site links |
+ 
+## 🛠️ Built With
+ 
+- **HTML5**: semantic structure (`header`, `main`, `section`, `article`, `footer`)
+- **CSS3**: Grid, Flexbox, CSS variables, and `clamp()` for fluid typography
+- **JavaScript**: a little vanilla JS for the mobile menu
+- **Font Awesome** for icons, **Google Fonts** (Work Sans), and **normalize.css**
+ 
+## 🚀 What I Improved After the First Version
+ 
+- Fixed invalid HTML (unclosed and extra `</div>` tags) and a broken `mailto` link
 - Replaced position hacks and negative margins with Grid and Flexbox
-- Made the mobile menu work with tap and keyboard (aria-expanded, Escape to close)
+- Made the mobile menu work with tap and keyboard (`aria-expanded`, Escape to close)
 - Added alt text, a form label, and visible keyboard focus
-- Respected prefers-reduced-motion
+- Respected `prefers-reduced-motion`
 - Reduced loaded font weights and lazy-loaded below-the-fold images
 - Reviewed and refactored with help from an AI assistant (Claude)
-
-## Project structure
--leon/
- - HTML File: index.html
- - css Files:
-            core.css, normalize.css, all.min.css
- - images/
-
-## What I learned
-- Turning a PSD design into a real layout
-- Building responsive layouts without fixed pixel offsets
-- Writing accessible navigation and semantic HTML
-- Debugging and refactoring my own code
-
-## Next steps
-- Replace the placeholder portfolio cards with real projects
-- Add a working contact form
-- Add dark mode
+ 
+## 📂 Project Structure
+ 
+```
+Leon-Project/
+├── index.html
+├── css/
+│   ├── core.css
+│   ├── normalize.css
+│   └── all.min.css
+├── webfonts/
+├── images/
+└── README.md
+```
+ 
+## ⭐ Credits
+ 
+- **PSD design:** [Leon PSD Agency Template on Graphberry](https://www.graphberry.com/item/leon-psd-agency-template)
+- **Course:** Elzero Web School
+- **Icons:** [Font Awesome](https://fontawesome.com)
+- **Fonts:** [Google Fonts](https://fonts.google.com)
+ 
+---
+ 
+<div align="center">
+ 
+<sub>Code © 2026 Marwan</sub>
+ 
+</div>
+ 
