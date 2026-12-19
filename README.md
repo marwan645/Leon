@@ -1,59 +1,57 @@
 <div align="center">
- 
+
 # 🦁 Leon
- 
+
 ### Creative Agency Landing Page
- 
-A responsive, single-page website for a creative agency, built with HTML, CSS, and a little vanilla JavaScript.
- 
+
+A responsive, single-page website presenting a creative agency concept, built with HTML and CSS.
+
 <br>
- 
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Font Awesome](https://img.shields.io/badge/Font_Awesome-528DD7?style=for-the-badge&logo=fontawesome&logoColor=white)
 ![Responsive](https://img.shields.io/badge/Responsive-Design-2ea44f?style=for-the-badge)
- 
+
 </div>
- 
+
 ---
- 
+
 ## 📖 About This Project
- 
-This is a learning project. I built it by converting a free PSD design into code while following the Elzero Web School course.
- 
-After finishing it, I went back to review my own code, fixed the mistakes I found, and refactored it to be cleaner and more accessible.
- 
-## 🧩 Sections 
-| | |
+
+Leon is a personal learning project based on a free PSD agency design. I recreated the design as a web page while following the Elzero Web School course.
+
+I also revisited the code to correct issues, improve the structure, and make the page clearer and more accessible.
+
+## 🧩 Sections
+
+| Section | Description |
 |:---|:---|
-| 🏠 **Landing hero** | The first impression and main call to action |
-| ✨ **Features** | What the agency offers at a glance |
-| 🛠️ **Services** | Detailed list of services |
-| 🖼️ **Portfolio** | Showcase of work |
-| 👥 **About** | Who the agency is |
-| 📬 **Contact & footer** | Contact details and site links |
- 
+| 🏠 **Landing** | The main introduction and agency message |
+| ✨ **Features** | A short overview of the agency's approach |
+| 🛠️ **Services** | A selection of services |
+| 🖼️ **Portfolio** | A showcase of selected work and interests |
+| 👥 **About** | A short introduction |
+| 📬 **Contact & footer** | Contact details and page footer |
+
 ## 🛠️ Built With
- 
-- **HTML5**: semantic structure (`header`, `main`, `section`, `article`, `footer`)
-- **CSS3**: Grid, Flexbox, CSS variables, and `clamp()` for fluid typography
-- **JavaScript**: a little vanilla JS for the mobile menu
-- **Font Awesome** for icons, **Google Fonts** (Work Sans), and **normalize.css**
- 
-## 🚀 What I Improved After the First Version
- 
-- Fixed invalid HTML (unclosed and extra `</div>` tags) and a broken `mailto` link
-- Replaced position hacks and negative margins with Grid and Flexbox
-- Made the mobile menu work with tap and keyboard (`aria-expanded`, Escape to close)
-- Added alt text, a form label, and visible keyboard focus
-- Respected `prefers-reduced-motion`
-- Reduced loaded font weights and lazy-loaded below-the-fold images
-- Reviewed and refactored with help from an AI assistant (Claude)
- 
+
+- **HTML5** for the page structure and content.
+- **CSS3** for layout, styling, Grid, and Flexbox.
+- **Font Awesome** for icons.
+- **Google Fonts** (Work Sans) for typography.
+- **normalize.css** for consistent browser defaults.
+
+## 🚀 Code Improvements
+
+- Corrected invalid HTML nesting and a broken `mailto` link.
+- Refined the HTML structure and improved image alternative text.
+- Reviewed CSS selectors and responsive styling.
+- Improved the overall clarity and maintainability of the code.
+
 ## 📂 Project Structure
- 
-```
+
+```text
 Leon-Project/
 ├── index.html
 ├── css/
@@ -64,19 +62,18 @@ Leon-Project/
 ├── images/
 └── README.md
 ```
- 
+
 ## ⭐ Credits
- 
+
 - **PSD design:** [Leon PSD Agency Template on Graphberry](https://www.graphberry.com/item/leon-psd-agency-template)
 - **Course:** Elzero Web School
 - **Icons:** [Font Awesome](https://fontawesome.com)
 - **Fonts:** [Google Fonts](https://fonts.google.com)
- 
+
 ---
- 
+
 <div align="center">
- 
+
 <sub>Code © 2026 Marwan</sub>
- 
+
 </div>
- 
