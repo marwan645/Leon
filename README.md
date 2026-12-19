@@ -63,10 +63,10 @@ Leon-Project/
 └── README.md
 ```
 
-## ⭐ Credits
+## ⭐ Credits & Learning Resources
 
 - **PSD design:** [Leon PSD Agency Template on Graphberry](https://www.graphberry.com/item/leon-psd-agency-template)
-- **Course:** Elzero Web School
+- **Course:** [Elzero Web School – HTML & CSS Playlist](https://youtube.com/playlist?list=PLDoPjvoNmBAzHSjcR-HnW9tnxyuye8KbF&si=4sP4ZllMSOycBv1_)
 - **Icons:** [Font Awesome](https://fontawesome.com)
 - **Fonts:** [Google Fonts](https://fonts.google.com)
 
