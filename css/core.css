@@ -157,7 +157,8 @@ header .container .links i {
     font-size: var(--third-font-size);
 }
 
-.features article h2,p {
+.features article h2,
+.features article p {
     text-transform: capitalize;
 }
 
@@ -339,17 +340,15 @@ header .container .links i {
     width: 120px;
     height: 250px;
     border-left: 60px solid var(--main-color);
-    border-bottom:60px solid var(--main-color);
+    border-bottom: 60px solid var(--main-color);
     z-index: -1;
-    right: -400px;
+    right: -80px;
     top: -30px;
 }
 .about .container .text {
     padding-left: 60px;
     position: relative;
     width: 60%;
-    left: 500px;
-    bottom: 165px;
 }
 .about .container .text p.bold-text {
     font-weight: bold;
@@ -417,99 +416,88 @@ header .container .links i {
 /* End Footer */
 
 @media (max-width: 768px) {
-.landing {
-    text-align: center;
-    line-height: 1.5;
-}
-.landing h1 {
-    font-size: 20px;
-}
-.landing p {
-    font-size: 15px;
-    line-height: 1;
-}
-.services .container {
-    text-align: center;
-}
-.services .photo img {
-    display: none;
-}
-.services .photo::before{
-    display: none;
-}
-.services .container .services-content .services-group {
-    display: grid;
-    grid-template-columns: 1fr;
-}
-.portfolio .container .portfolio-content .card {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-}
-.about .container .about-content .image {
-    display: none;
-}
-.about .container .text {
-    display: block;
-    padding: 40px;
-    transform: translate(-50%, 50%);
-    left: 50%;
-}
+    .landing {
+        text-align: center;
+        line-height: 1.5;
+    }
+
+    .landing h1 {
+        font-size: 20px;
+    }
+
+    .landing p {
+        font-size: 15px;
+        line-height: 1.4;
+    }
+
+    .services .container {
+        text-align: center;
+    }
+
+    .services .photo {
+        display: none;
+    }
+
+    .services .container .services-content .services-group {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio .container .portfolio-content .card {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .about .container .about-content .image {
+        display: none;
+    }
+
+    .about .container .text {
+        width: 100%;
+        padding: 0;
+        left: auto;
+        bottom: auto;
+        transform: none;
+    }
 }
 
 @media (max-width: 992px) {
-.photo {
-    display: none;
-}
-.photo img {
-    display: none;
-}
-.photo::before {
-    display: none;
-}
-.about .about-content .image::after {
-    margin-right: 100px;
-}
-.about .container .text {
-    max-width: 500px;
-    padding: 10%;
-    display: block;
-    transform: translate(-50%, 10%);
-    left: 50%;
+    .photo {
+        display: none;
+    }
 
-}
-.about .container .text p.bold-text {
-    font-weight: bold;
-    line-height: 2;
-    margin-bottom: 20px;
-}
-.about .container .text hr {
-    margin-right: 100px;
-}
-.about .container .text {
-    padding-left: 0;
-    width: 100%;
-}
-.portfolio .portfolio-content {
-    margin: 80px;
-}
-.about .container .special-heading {
-    margin-bottom: var(--section-padding);
-}
-.portfolio .container .portfolio-content {
-    display: flex;
-    flex-direction: column;
-    margin-top: 80px;
-    width: 70%;
-}
-.portfolio .container .portfolio-content .card img {
-    width: 100%;
-}
-.about .container .about-content .image {
-    display: none;
-}
-.about .container .special-heading {
-    margin-bottom: 60px;
-}
+    .about .container .about-content {
+        justify-content: center;
+    }
+
+    .about .container .about-content .image {
+        display: none;
+    }
+
+    .about .container .text {
+        width: 100%;
+        max-width: 650px;
+        padding: 0;
+        left: auto;
+        bottom: auto;
+        transform: none;
+    }
+
+    .portfolio .container .portfolio-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 80px auto 0;
+        width: 100%;
+    }
+
+    .portfolio .container .portfolio-content .card {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .portfolio .container .portfolio-content .card img {
+        width: 100%;
+    }
 }
