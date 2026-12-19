@@ -1,8 +1,6 @@
 <div align="center">
 
-# 🦁 Leon
-
-### Creative Agency Landing Page
+# Leon
 
 A responsive, single-page website presenting a creative agency concept, built with HTML and CSS.
 
@@ -10,39 +8,39 @@ A responsive, single-page website presenting a creative agency concept, built wi
 
 ---
 
-## 📖 About This Project
+## About This Project
 
 Leon is a personal learning project based on a free PSD agency design. I recreated the design as a web page while following the Elzero Web School course.
 
+**Design template:** [Leon PSD Agency Template on Graphberry](https://www.graphberry.com/item/leon-psd-agency-template)  
+**Learning resource:** [Elzero Web School – HTML & CSS Playlist](https://youtube.com/playlist?list=PLDoPjvoNmBAzHSjcR-HnW9tnxyuye8KbF&si=4sP4ZllMSOycBv1_)
+
 I also revisited the code to correct issues, improve the structure, and make the page clearer and more accessible.
 
-## 🧩 Sections
+## Sections
 
 | Section | Description |
 |:---|:---|
-| 🏠 **Landing** | The main introduction and agency message |
-| ✨ **Features** | A short overview of the agency's approach |
-| 🛠️ **Services** | A selection of services |
-| 🖼️ **Portfolio** | A showcase of selected work and interests |
-| 👥 **About** | A short introduction |
-| 📬 **Contact & footer** | Contact details and page footer |
+| **Landing** | The main introduction and agency message |
+| **Features** | A short overview of the agency's approach |
+| **Services** | A selection of services |
+| **Portfolio** | A showcase of selected work and interests |
+| **About** | A short introduction |
+| **Contact & footer** | Contact details and page footer |
 
-## 🛠️ Built With
+## Technologies
 
 - **HTML5** for the page structure and content.
-- **CSS3** for layout, styling, Grid, and Flexbox.
-- **Font Awesome** for icons.
-- **Google Fonts** (Work Sans) for typography.
-- **normalize.css** for consistent browser defaults.
+- **CSS3** for layout, styling, Grid, Flexbox, and responsive presentation.
 
-## 🚀 Code Improvements
+## Code Improvements
 
 - Corrected invalid HTML nesting and a broken `mailto` link.
 - Refined the HTML structure and improved image alternative text.
 - Reviewed CSS selectors and responsive styling.
 - Improved the overall clarity and maintainability of the code.
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 Leon-Project/
@@ -56,17 +54,16 @@ Leon-Project/
 └── README.md
 ```
 
-## ⭐ Credits & Learning Resources
+## Credits
 
-- **PSD design:** [Leon PSD Agency Template on Graphberry](https://www.graphberry.com/item/leon-psd-agency-template)
-- **Course:** [Elzero Web School – HTML & CSS Playlist](https://youtube.com/playlist?list=PLDoPjvoNmBAzHSjcR-HnW9tnxyuye8KbF&si=4sP4ZllMSOycBv1_)
 - **Icons:** [Font Awesome](https://fontawesome.com)
 - **Fonts:** [Google Fonts](https://fonts.google.com)
+- **CSS reset:** [normalize.css](https://necolas.github.io/normalize.css/)
 
 ---
 
 <div align="center">
 
-<sub>© 2026 Marwan · All rights reserved</sub>
+<sub>© 2026 Marwan. All rights reserved.</sub>
 
 </div>
